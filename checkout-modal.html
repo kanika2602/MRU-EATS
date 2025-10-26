@@ -1,0 +1,41 @@
+<div class="checkout-modal" id="checkout-modal">
+    <div class="checkout-content">
+        <div class="checkout-header">
+            <button class="back-btn" onclick="goBackToCart()">← Back</button>
+            <h3>Complete Your Order</h3>
+        </div>
+        <div class="order-summary">
+            <h4>Order Summary</h4>
+            <div id="checkout-items"></div>
+            <div class="order-total" id="checkout-total"></div>
+        </div>
+        <form id="checkout-form" onsubmit="processPayment(event)">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="payment-method">Payment Method</label>
+                <select id="payment-method" required>
+                    <option value="">Select Payment Method</option>
+                    <option value="card">Credit/Debit Card</option>
+                    <option value="upi">UPI</option>
+                    <option value="cash">Cash on Delivery</option>
+                    <option value="wallet">Digital Wallet</option>
+                </select>
+            </div>
+            <div class="checkout-buttons">
+                <button type="button" class="cancel-checkout" onclick="closeCheckoutModal()">Cancel</button>
+                <button type="submit" class="confirm-payment">Confirm Payment</button>
+            </div>
+        </form>
+    </div>
+</div>

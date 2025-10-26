@@ -1,0 +1,43 @@
+<section id="dashboard" class="dashboard-section" style="display: none;">
+    <div class="dashboard-header">
+        <h2>Welcome back, <span id="user-name"></span>!</h2>
+        <div class="dashboard-actions">
+            <button class="action-btn" onclick="showOrderHistory()">📋 Orders</button>
+            <button class="action-btn" onclick="showFavorites()">❤️ Favorites</button>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+    </div>
+    <div class="dashboard-content">
+        <h3>Choose Your Favorite Stall</h3>
+        <div class="stalls-grid">
+            <div class="stall-card" onclick="showMenu('bunkyard')">
+                <h3>Bunkyard</h3>
+                <p>Casual Dining</p>
+            </div>
+            <div class="stall-card" onclick="showMenu('nescafeMRIS')">
+                <h3>Nescafé (MRIS)</h3>
+                <p>Coffee & Beverages</p>
+            </div>
+            <div class="stall-card" onclick="showMenu('nescafeDental')">
+                <h3>Nescafé (Dental)</h3>
+                <p>Coffee & Beverages</p>
+            </div>
+            <div class="stall-card" onclick="showMenu('crunchyBurger')">
+                <h3>Crunchy Burger</h3>
+                <p>Juicy Burgers & Fries</p>
+            </div>
+            <div class="stall-card" onclick="showMenu('chaiGaram')">
+                <h3>Chai Garam Red Brick</h3>
+                <p>Traditional Indian Snacks</p>
+            </div>
+            <div class="stall-card" onclick="showMenu('subway')">
+                <h3>Subway</h3>
+                <p>Fresh Sandwiches</p>
+            </div>
+            <div class="stall-card" onclick="showMenu('wtSmith')">
+                <h3>W T Smith</h3>
+                <p>Bookstore & Stationery</p>
+            </div>
+        </div>
+    </div>
+</section>
